@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube İçerik Strateji ve Analiz Uygulaması</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-6xl mx-auto">
+        <header class="mb-8 text-center md:text-left">
+            <h1 class="text-3xl md:text-4xl font-bold text-red-5xl text-red-5xl text-red-5xl bg-gradient-to-r from-red-500 to-amber-500 bg-clip-text text-transparent">
+                🚀 YouTube İçerik Strateji & Analiz
+            </h1>
+            <p class="text-slate-400 mt-2 text-sm md:text-base">
+                Hangi içeriğin toplum tarafından sevildiğini analiz et, sonraki video stratejini belirle!
+            </p>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+            
+            <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 shadow-xl">
+                <h2 class="text-xl font-bold mb-4 flex items-center gap-2 text-amber-400">
+                    ➕ Yeni Video Ekle
+                </h2>
+                <form id="videoForm" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-400 uppercase mb-1">Video Başlığı</label>
+                        <input type="text" id="videoTitle" required class="w-full bg-slate-900 border border-slate-700 rounded-lg p-2.5 text-white focus:outline-none focus:border-red-500" placeholder="Örn: Fortnite Gizli Taktikler">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-400 uppercase mb-1">Kategori</label>
+                        <select id="videoCategory" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-2.5 text-white focus:outline-none focus:border-red-500">
+                            <option value="Oyun">🎮 Oyun (Fortnite vb.)</option>
+                            <option value="Coğrafya">🌍 Coğrafya</option>
+                            <option value="İlginç Bilgi">💡 İlginç Bilgi</option>
+                            <option value="Eğitim">📚 Eğitim/Soru Cevap</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-400 uppercase mb-1">Görüntülenme Sayısı</label>
+                        <input type="number" id="videoViews" required min="0" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-2.5 text-white focus:outline-none focus:border-red-500" placeholder="Örn: 12500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-400 uppercase mb-1">Başarı Notları (Neden Tuttu/Tutmadı?)</label>
+                        <textarea id="video
